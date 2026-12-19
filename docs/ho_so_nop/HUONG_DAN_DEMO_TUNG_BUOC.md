@@ -3,7 +3,6 @@
 Tài liệu cầm tay cho cả nhóm khi demo trực tiếp với thầy. Mỗi bước ghi: **ai làm**, **gõ ở cửa sổ nào**, **lệnh**, **kết quả đúng trông như thế nào**, **câu nói**. Các con số "kết quả đúng" là số đã đo thật ngày 19/11/2026. Khi demo số có thể lệch một chút, đó là bình thường.
 
 Tổng thời gian: khoảng 15 phút trình bày, sau đó hỏi đáp.
-
 ---
 
 ## Mẹo quan trọng nhất: đang ở máy nào?
@@ -20,20 +19,19 @@ Lỗi hay gặp: đã ở trên server rồi mà còn gõ `ssh ...`, máy sẽ h
 ---
 
 ## PHẦN A. CHUẨN BỊ (30 phút trước giờ bảo vệ)
-
 ### A1. Mở 3 cửa sổ PowerShell trên laptop
 
 Mở PowerShell, gõ lần lượt để mở từng cửa sổ (hoặc mở 3 cửa sổ rồi gõ từng lệnh vào từng cái).
 
 **Cửa sổ 1 – SSH vào server** (SV2, SV3 dùng):
-```powershell
+<!-- ```powershell
 cd <thu-muc-du-an>
 ssh -i de20-server-key.pem ubuntu@<IP-EC2>
 ```
 Sau khi vào được server (thấy dấu nhắc `ubuntu@ip-...`), gõ tiếp:
 ```bash
-cd ~/server-performance-monitoring
-```
+cd ~/server-performance-monitoring -->
+
 
 **Cửa sổ 2 – Đường hầm Grafana** (để nguyên suốt buổi, **không đóng**):
 ```powershell
